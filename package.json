@@ -1,0 +1,23 @@
+{
+  "name": "jordimayor-fisica",
+  "version": "1.2.9",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "node cloudflare/prepare-assets.mjs && node cloudflare/build.mjs",
+    "check": "npm run build && node cloudflare/check-gravity.cjs",
+    "deploy": "npm run check && wrangler deploy"
+  },
+  "dependencies": {
+    "katex": "0.16.22"
+  },
+  "devDependencies": {
+    "wrangler": "4.151.3"
+  },
+  "overrides": {
+    "@speed-highlight/core": "1.2.24"
+  }
+}
