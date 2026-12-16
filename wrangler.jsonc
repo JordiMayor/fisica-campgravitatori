@@ -1,0 +1,7 @@
+{
+  "name": "jordimayor-fisica-gravitatori",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "./cloudflare/public"
+  }
+}
